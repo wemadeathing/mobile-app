@@ -1,5 +1,10 @@
 import { Stack } from 'expo-router';
+import { TodoProvider } from '../contexts/TodoContext';
 
 export default function RootLayout() {
-  return <Stack screenOptions={{ headerShown: false }} />;
+  return (
+    <TodoProvider>
+      <Stack screenOptions={{ headerShown: false }} />
+    </TodoProvider>
+  );
 }
